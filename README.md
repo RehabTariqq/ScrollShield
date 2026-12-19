@@ -1,6 +1,6 @@
 # ScrollShield
 
-A calm, judgment-free digital wellbeing app that helps teenagers understand and gradually reduce excessive scrolling. All data stays in your browser: no accounts, no database, no API keys.
+A calm, judgment-free digital wellbeing app that helps teenagers understand and gradually reduce excessive scrolling. All data stays in your browser: no accounts, no database, no API keys..
 
 ## Problem statement
 
